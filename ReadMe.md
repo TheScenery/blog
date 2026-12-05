@@ -66,6 +66,11 @@ cd ../blog && npm run sync:world
 git push origin master:release
 ```
 
+### 关于 /blog/ 路径
+
+`static/blog/index.html` 是一个跳转页：域名切到 `blog` 仓库根路径后，旧的
+`/blog/` 链接会自动回到首页。
+
 ### 关于根域名
 
 当前 `home.thescenery.top` 仍由旧仓库 `TheScenery.github.io` 提供，blog 仓库的 Pages
