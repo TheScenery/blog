@@ -4,10 +4,10 @@ date: 2024-01-07T10:21:58+08:00
 description: 《你不知道的JavaScript》读书笔记
 categories: ['充电']
 tags: ['JavaScript']
-draft: true
+draft: false
 ---
 
-# Yoy Don't Know JavaScript 
+## You Don't Know JavaScript 
 
 1. typeof用来判断类型，但是 `typeof null === object`
 

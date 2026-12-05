@@ -1,0 +1,11 @@
+{
+  "name": "thescenery-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TheScenery personal portal — Hugo source",
+  "scripts": {
+    "dev": "hugo server -D",
+    "build": "hugo --gc --minify",
+    "sync:world": "node scripts/sync-agentic-world.mjs"
+  }
+}
